@@ -31,8 +31,8 @@ export default defineConfig({
                 name: "AppDecide",
                 short_name: "AppDecide",
                 description: "A tool to help you decide on the best development strategy for your next project.",
-                theme_color: "#000",
-                background_color: "#000",
+                theme_color: "#1c2b45",
+                background_color: "#faf9f6",
                 display: "standalone",
                 icons: [
                     {
